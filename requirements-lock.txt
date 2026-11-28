@@ -1,0 +1,22 @@
+# Python 3.12.7. Includes the transitive dependencies of the reproduction code.
+clarabel==0.10.0
+contourpy==1.2.0
+cycler==0.11.0
+fonttools==4.51.0
+kiwisolver==1.4.4
+llvmlite==0.43.0
+matplotlib==3.9.2
+mpmath==1.3.0
+numba==0.60.0
+numpy==1.26.4
+packaging==24.1
+pandas==2.2.2
+pillow==10.4.0
+pyparsing==3.1.2
+python-dateutil==2.9.0.post0
+pytz==2024.1
+scipy==1.13.1
+six==1.16.0
+sympy==1.13.2
+threadpoolctl==3.5.0
+tzdata==2023.3

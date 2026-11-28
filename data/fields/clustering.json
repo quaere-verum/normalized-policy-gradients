@@ -1,0 +1,463 @@
+{
+  "method": "Connected components of the graph with Euclidean distance at most the specified tolerance, within seed, family and rule. Reduced coordinates use the orthonormal within-state contrast basis of the flow implementation.",
+  "scope": "Counts pool parameter positions by family and rule. Since epsilon is fixed at a multiple of the initial Fisher trace, different starts may define different vector fields. Fixed-epsilon counts use exact equality of the saved epsilon within the group.",
+  "primary": {
+    "1e-03": {
+      "by_family": {
+        "tabular": 0,
+        "mixed": 0,
+        "shared2": 108,
+        "shared1": 548
+      },
+      "by_rule": {
+        "sample_score": 450,
+        "state_trace": 206
+      },
+      "by_family_and_rule": {
+        "tabular": {
+          "sample_score": 0,
+          "state_trace": 0
+        },
+        "mixed": {
+          "sample_score": 0,
+          "state_trace": 0
+        },
+        "shared2": {
+          "sample_score": 69,
+          "state_trace": 39
+        },
+        "shared1": {
+          "sample_score": 381,
+          "state_trace": 167
+        }
+      },
+      "distinct_positions": 656,
+      "with_varying_epsilon": 61,
+      "positions_if_epsilon_must_match": 728,
+      "multiplicity_counts": {
+        "1": 595,
+        "2": 50,
+        "3": 11
+      }
+    },
+    "1e-04": {
+      "by_family": {
+        "tabular": 0,
+        "mixed": 0,
+        "shared2": 111,
+        "shared1": 609
+      },
+      "by_rule": {
+        "sample_score": 486,
+        "state_trace": 234
+      },
+      "by_family_and_rule": {
+        "tabular": {
+          "sample_score": 0,
+          "state_trace": 0
+        },
+        "mixed": {
+          "sample_score": 0,
+          "state_trace": 0
+        },
+        "shared2": {
+          "sample_score": 69,
+          "state_trace": 42
+        },
+        "shared1": {
+          "sample_score": 417,
+          "state_trace": 192
+        }
+      },
+      "distinct_positions": 720,
+      "with_varying_epsilon": 7,
+      "positions_if_epsilon_must_match": 728,
+      "multiplicity_counts": {
+        "1": 713,
+        "2": 6,
+        "3": 1
+      }
+    },
+    "1e-05": {
+      "by_family": {
+        "tabular": 0,
+        "mixed": 0,
+        "shared2": 111,
+        "shared1": 617
+      },
+      "by_rule": {
+        "sample_score": 492,
+        "state_trace": 236
+      },
+      "by_family_and_rule": {
+        "tabular": {
+          "sample_score": 0,
+          "state_trace": 0
+        },
+        "mixed": {
+          "sample_score": 0,
+          "state_trace": 0
+        },
+        "shared2": {
+          "sample_score": 69,
+          "state_trace": 42
+        },
+        "shared1": {
+          "sample_score": 423,
+          "state_trace": 194
+        }
+      },
+      "distinct_positions": 728,
+      "with_varying_epsilon": 0,
+      "positions_if_epsilon_must_match": 728,
+      "multiplicity_counts": {
+        "1": 728
+      }
+    }
+  },
+  "positive_regularization": {
+    "1e-04": {
+      "1e-03": {
+        "by_family": {
+          "tabular": 0,
+          "mixed": 0,
+          "shared2": 90,
+          "shared1": 494
+        },
+        "by_rule": {
+          "sample_score": 464,
+          "state_trace": 120
+        },
+        "by_family_and_rule": {
+          "tabular": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "mixed": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "shared2": {
+            "sample_score": 69,
+            "state_trace": 21
+          },
+          "shared1": {
+            "sample_score": 395,
+            "state_trace": 99
+          }
+        },
+        "distinct_positions": 584,
+        "with_varying_epsilon": 132,
+        "positions_if_epsilon_must_match": 774,
+        "multiplicity_counts": {
+          "1": 452,
+          "2": 74,
+          "3": 58
+        }
+      },
+      "1e-04": {
+        "by_family": {
+          "tabular": 0,
+          "mixed": 0,
+          "shared2": 109,
+          "shared1": 601
+        },
+        "by_rule": {
+          "sample_score": 515,
+          "state_trace": 195
+        },
+        "by_family_and_rule": {
+          "tabular": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "mixed": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "shared2": {
+            "sample_score": 78,
+            "state_trace": 31
+          },
+          "shared1": {
+            "sample_score": 437,
+            "state_trace": 164
+          }
+        },
+        "distinct_positions": 710,
+        "with_varying_epsilon": 54,
+        "positions_if_epsilon_must_match": 774,
+        "multiplicity_counts": {
+          "1": 656,
+          "2": 44,
+          "3": 10
+        }
+      },
+      "1e-05": {
+        "by_family": {
+          "tabular": 0,
+          "mixed": 0,
+          "shared2": 112,
+          "shared1": 658
+        },
+        "by_rule": {
+          "sample_score": 547,
+          "state_trace": 223
+        },
+        "by_family_and_rule": {
+          "tabular": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "mixed": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "shared2": {
+            "sample_score": 78,
+            "state_trace": 34
+          },
+          "shared1": {
+            "sample_score": 469,
+            "state_trace": 189
+          }
+        },
+        "distinct_positions": 770,
+        "with_varying_epsilon": 3,
+        "positions_if_epsilon_must_match": 774,
+        "multiplicity_counts": {
+          "1": 767,
+          "2": 2,
+          "3": 1
+        }
+      }
+    },
+    "1e-03": {
+      "1e-03": {
+        "by_family": {
+          "tabular": 0,
+          "mixed": 0,
+          "shared2": 108,
+          "shared1": 548
+        },
+        "by_rule": {
+          "sample_score": 450,
+          "state_trace": 206
+        },
+        "by_family_and_rule": {
+          "tabular": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "mixed": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "shared2": {
+            "sample_score": 69,
+            "state_trace": 39
+          },
+          "shared1": {
+            "sample_score": 381,
+            "state_trace": 167
+          }
+        },
+        "distinct_positions": 656,
+        "with_varying_epsilon": 61,
+        "positions_if_epsilon_must_match": 728,
+        "multiplicity_counts": {
+          "1": 595,
+          "2": 50,
+          "3": 11
+        }
+      },
+      "1e-04": {
+        "by_family": {
+          "tabular": 0,
+          "mixed": 0,
+          "shared2": 111,
+          "shared1": 609
+        },
+        "by_rule": {
+          "sample_score": 486,
+          "state_trace": 234
+        },
+        "by_family_and_rule": {
+          "tabular": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "mixed": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "shared2": {
+            "sample_score": 69,
+            "state_trace": 42
+          },
+          "shared1": {
+            "sample_score": 417,
+            "state_trace": 192
+          }
+        },
+        "distinct_positions": 720,
+        "with_varying_epsilon": 7,
+        "positions_if_epsilon_must_match": 728,
+        "multiplicity_counts": {
+          "1": 713,
+          "2": 6,
+          "3": 1
+        }
+      },
+      "1e-05": {
+        "by_family": {
+          "tabular": 0,
+          "mixed": 0,
+          "shared2": 111,
+          "shared1": 617
+        },
+        "by_rule": {
+          "sample_score": 492,
+          "state_trace": 236
+        },
+        "by_family_and_rule": {
+          "tabular": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "mixed": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "shared2": {
+            "sample_score": 69,
+            "state_trace": 42
+          },
+          "shared1": {
+            "sample_score": 423,
+            "state_trace": 194
+          }
+        },
+        "distinct_positions": 728,
+        "with_varying_epsilon": 0,
+        "positions_if_epsilon_must_match": 728,
+        "multiplicity_counts": {
+          "1": 728
+        }
+      }
+    },
+    "1e-02": {
+      "1e-03": {
+        "by_family": {
+          "tabular": 0,
+          "mixed": 0,
+          "shared2": 104,
+          "shared1": 561
+        },
+        "by_rule": {
+          "sample_score": 414,
+          "state_trace": 251
+        },
+        "by_family_and_rule": {
+          "tabular": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "mixed": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "shared2": {
+            "sample_score": 57,
+            "state_trace": 47
+          },
+          "shared1": {
+            "sample_score": 357,
+            "state_trace": 204
+          }
+        },
+        "distinct_positions": 665,
+        "with_varying_epsilon": 9,
+        "positions_if_epsilon_must_match": 675,
+        "multiplicity_counts": {
+          "1": 656,
+          "2": 8,
+          "3": 1
+        }
+      },
+      "1e-04": {
+        "by_family": {
+          "tabular": 0,
+          "mixed": 0,
+          "shared2": 105,
+          "shared1": 569
+        },
+        "by_rule": {
+          "sample_score": 421,
+          "state_trace": 253
+        },
+        "by_family_and_rule": {
+          "tabular": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "mixed": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "shared2": {
+            "sample_score": 58,
+            "state_trace": 47
+          },
+          "shared1": {
+            "sample_score": 363,
+            "state_trace": 206
+          }
+        },
+        "distinct_positions": 674,
+        "with_varying_epsilon": 1,
+        "positions_if_epsilon_must_match": 675,
+        "multiplicity_counts": {
+          "1": 673,
+          "2": 1
+        }
+      },
+      "1e-05": {
+        "by_family": {
+          "tabular": 0,
+          "mixed": 0,
+          "shared2": 105,
+          "shared1": 570
+        },
+        "by_rule": {
+          "sample_score": 422,
+          "state_trace": 253
+        },
+        "by_family_and_rule": {
+          "tabular": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "mixed": {
+            "sample_score": 0,
+            "state_trace": 0
+          },
+          "shared2": {
+            "sample_score": 58,
+            "state_trace": 47
+          },
+          "shared1": {
+            "sample_score": 364,
+            "state_trace": 206
+          }
+        },
+        "distinct_positions": 675,
+        "with_varying_epsilon": 0,
+        "positions_if_epsilon_must_match": 675,
+        "multiplicity_counts": {
+          "1": 675
+        }
+      }
+    }
+  }
+}
